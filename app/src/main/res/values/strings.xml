@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ZenFocus Pro</string>
+    <string name="accessibility_service_description">ZenFocus Pro uses window state changes solely during active focus sessions to redirect away from apps you explicitly chose to block. No screen text, passwords, or view hierarchies are read or collected.</string>
+    <string name="device_admin_description">Optional uninstall protection while focus sessions are enabled. Leave disabled unless you want extra commitment protection.</string>
+    <string name="notification_channel_name">Focus Sessions &amp; Soundscapes</string>
+    <string name="notification_channel_desc">Displays remaining focus countdown and ambient sound controls.</string>
+</resources>

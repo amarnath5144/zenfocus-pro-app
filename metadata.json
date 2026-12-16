@@ -1,0 +1,6 @@
+{
+  "name": "ZenFocus Pro",
+  "description": "Minimalist Sanatani focus timer, animated bonsai companion, synthesized ambient soundscapes, and lightweight app blocker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
